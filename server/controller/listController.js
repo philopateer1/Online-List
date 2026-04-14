@@ -16,7 +16,7 @@ async function getAllItems(req,res){
         const itemData = await Item.find();
         res.status(200).json({itemData});
     }catch(err){
-        res.status(500).json({err: "Internal server problem"})
+        res.status(500).json({err: "Internal server problem"});
     }
 };
 
@@ -26,7 +26,7 @@ async function getItemById(req,res){
         if(!item) return res.status(404).json({error: "Item not found"});
         res.status(200).json({item});
     }catch(err){
-        res.status(500).json({err: "Internal server problem"})
+        res.status(500).json({err: "Internal server problem"});
     }
 };
 
@@ -42,7 +42,7 @@ async function createItem(req,res){
 
         res.status(201).json({msg: "Item created successfully", newItem});
     }catch(err){
-        res.status(500).json({err: "Internal server problem"})
+        res.status(500).json({err: "Internal server problem"});
     }
 };
 
@@ -57,7 +57,7 @@ async function updateItem(req,res){
     
         res.status(200).json({msg:"item updated successfully", updatedItem});
     }catch(err){
-        res.status(500).json({err: "Internal server problem"})
+        res.status(500).json({err: "Internal server problem"});
     }
 };
 
@@ -68,7 +68,7 @@ async function deleteItem(req,res){
 
         res.status(200).json({msg:"Item deleted successfully"});
     }catch(err){
-        res.status(500).json({err: "Internal server problem"})
+        res.status(500).json({err: "Internal server problem"});
     }
 };
 
